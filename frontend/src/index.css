@@ -1,0 +1,39 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  html {
+    scroll-behavior: smooth;
+  }
+  body {
+    font-family: "Inter", sans-serif;
+    background-color: #0f1420;
+    background-image: radial-gradient(circle at top, rgba(76, 125, 255, 0.12), transparent 55%);
+    min-height: 100vh;
+  }
+  h1, h2, h3, h4 {
+    font-family: "Space Grotesk", sans-serif;
+  }
+}
+
+@layer components {
+  .btn-primary {
+    @apply inline-flex items-center justify-center gap-2 rounded-xl bg-brand-500 px-5 py-2.5 text-sm font-semibold text-white shadow-glow transition hover:bg-brand-600 active:scale-[0.98] disabled:opacity-50 disabled:pointer-events-none;
+  }
+  .btn-secondary {
+    @apply inline-flex items-center justify-center gap-2 rounded-xl border border-line bg-card px-5 py-2.5 text-sm font-semibold text-slate-200 transition hover:border-brand-500/60 hover:text-white active:scale-[0.98];
+  }
+  .card {
+    @apply rounded-2xl border border-line bg-card p-6 shadow-card;
+  }
+  .input-field {
+    @apply w-full rounded-lg border border-line bg-surface px-3.5 py-2.5 text-sm text-slate-100 placeholder:text-slate-500 outline-none transition focus:border-brand-500 focus:ring-2 focus:ring-brand-500/25;
+  }
+  .label {
+    @apply mb-1.5 block text-xs font-semibold uppercase tracking-wide text-slate-400;
+  }
+  .badge {
+    @apply inline-flex items-center rounded-full px-2.5 py-1 text-xs font-semibold;
+  }
+}
